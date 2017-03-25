@@ -1,4 +1,19 @@
 ![FATEC ADS](https://github.com/christiancms/Restaurante/blob/master/logo.jpg)
 
-Welcome to the Restaurante wiki!
-Teste linha.
+Aluno: Christian Medeiros de Souza
+Orientador: Prof. Me Ângelo Gonçalves da Luz
+E-mail: christian.souza@gmail.com
+
+***
+Título
+Restaurante
+***
+## TCC 1
+Proposta
+***
+## Introdução e Objetivo Geral
+Introdução e Objetivo Geral
+## Levantamento de requisitos
+Funcionais e não funcionais
+## Cronograma
+Cronograma
