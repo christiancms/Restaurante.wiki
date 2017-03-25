@@ -8,7 +8,7 @@ E-mail: christian.souza@gmail.com
 
 ***
 Título
-Restaurante
+Controle de pedidos para restaurante
 ***
 ## TCC 1
 Proposta
