@@ -1,6 +1,8 @@
 ![FATEC ADS](https://github.com/christiancms/Restaurante/blob/master/logo.jpg)
 
-Aluno: Christian Medeiros de Souza
+Curso: Análise e Desenvolvimento de Sistemas
+
+Discente: Christian Medeiros de Souza
 
 Orientador: Prof. Me Ângelo Gonçalves da Luz
 
