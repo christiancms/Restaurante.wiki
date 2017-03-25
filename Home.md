@@ -1,2 +1,2 @@
-Welcome to the Restaurante wiki!  
+Welcome to the Restaurante wiki!   
 Teste linha.
