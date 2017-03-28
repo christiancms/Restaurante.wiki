@@ -69,3 +69,13 @@ O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o proje
 | 2º Seminário  |   |   |  Dia:13 |   |
 | E. Artigo  |   |   |   | Dia:19  |
 | S. Final  |   |   |   | Dia:26  |
+
+Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
+------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
+Realizar um aprofundamento nas tecnologias utilizadas | Pendente  | | | | | | |
+Projetar as telas do sistema | | Pendente | | | | 
+Aprimorar as funcionalidades e o design do sistema | |Pendente| | | | | | | |
+Desenvolver a modelagem do Diagrama ER | | | Pendente | | | | | | |
+Implementar o banco de dados | | | Pendente | | | | | |
+Desenvolver o sistema | | | |Pendente| Pendente|Pendente|Pendente|Pendente|
+Efetuar testes no sistema | | | | | | | | |Pendente|]
