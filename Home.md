@@ -62,14 +62,6 @@ O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o proje
 * [RNF 005] Compatível com monitores de toque.
 
 ### Cronograma
-| Mês  | Mar  | Abr  | Mai  |  Jun |
-|---|---|---|---|---|
-| Anteprojeto | Dia:27  |   |   |   |
-|  1º Seminário |   | Dia:01  |   |   |
-| 2º Seminário  |   |   |  Dia:13 |   |
-| E. Artigo  |   |   |   | Dia:19  |
-| S. Final  |   |   |   | Dia:26  |
-
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
 Realizar um aprofundamento nas tecnologias utilizadas | Pendente  | | | | | | |
@@ -79,3 +71,12 @@ Desenvolver a modelagem do Diagrama ER | | | Pendente | | | | | | |
 Implementar o banco de dados | | | Pendente | | | | | |
 Desenvolver o sistema | | | |Pendente| Pendente|Pendente|Pendente|Pendente|
 Efetuar testes no sistema | | | | | | | | |Pendente|]
+
+### Datas e Prazos
+| Mês  | Mar  | Abr  | Mai  |  Jun |
+|---|---|---|---|---|
+| Anteprojeto | Dia:27  |   |   |   |
+|  1º Seminário |   | Dia:01  |   |   |
+| 2º Seminário  |   |   |  Dia:13 |   |
+| E. Artigo  |   |   |   | Dia:19  |
+| S. Final  |   |   |   | Dia:26  |
