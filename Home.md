@@ -4,16 +4,14 @@ Curso: Análise e Desenvolvimento de Sistemas
 
 Discente: Christian Medeiros de Souza
 
-Orientador: Prof. Me Ângelo Gonçalves da Luz
+Orientador Informal: Prof. Me Ângelo Gonçalves da Luz
 
 E-mail: christian.souza@gmail.com
 
 ***
 ## Título
-Controle de pedidos para restaurante
+EzzySoft - Controle de pedidos para restaurante
 ***
-## TCC 1
-Proposta
 ***
 ## Introdução e Objetivo Geral
 Introdução e Objetivo Geral
