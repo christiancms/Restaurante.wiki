@@ -76,6 +76,6 @@ Efetuar testes no sistema | | | | | | | | |X|]
 | S. Final  |   |   |   | Dia:26  |
 
 Legenda:
-Concluído: V
+<br />Concluído: V
 
 Pendente: X
