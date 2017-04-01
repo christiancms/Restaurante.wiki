@@ -44,6 +44,9 @@ O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o proje
 * [RF 008] Visualizar cardápio;
 * [RF 009] Enviar pedido para cozinha;
 * [RF 010] Confirmação de pedidos;
+* [RF 011] Relatórios financeiro de vendas;
+* [RF 012] Relatório de produto por consumo;
+* [RF 013] Relatório de consumo por marca;
 
 **Requisitos Não Funcionais**
 * [RNF 001] Interface Amigável
