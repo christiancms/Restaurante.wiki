@@ -20,15 +20,15 @@ A facilidade na aquisição de dispositivos móveis gerou uma mudança no compor
 Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** no andamento da  produção dos alimentos e disponbilidade de bebidas conforme o consumo.
 
 ### Objetivos Específicos
-**Realizar** estudo sobre as tecnologias utilizadas;
-**Verificar** a comunicação e entre a produção e o garçom assim como entre o mesmo e o cliente;
-** Projetar** as telas do sistema;
-**Identificar** qual a melhor forma de realizar os pedidos;
-**Modelagem** do diagrama ER;
-**Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
-**Analisar** a estrutura que recebe as informações e como são organizadas;
-**Apresentar** relatório para correção de possíveis de falhas.
-**Efetuar** testes;
+* **Realizar** estudo sobre as tecnologias utilizadas;
+* **Verificar** a comunicação e entre a produção e o garçom assim como entre o mesmo e o cliente;
+* **Projetar** as telas do sistema;
+* **Identificar** qual a melhor forma de realizar os pedidos;
+* **Modelagem** do diagrama ER;
+* **Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
+* **Analisar** a estrutura que recebe as informações e como são organizadas;
+* **Apresentar** relatório para correção de possíveis de falhas;
+* **Efetuar** testes;
 
 ### Levantamento de Requisitos
 O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o projeto inicial.
