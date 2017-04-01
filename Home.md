@@ -13,13 +13,6 @@ E-mail: christian.souza@gmail.com
 EzzySoft - Controle de pedidos para restaurante
 
 ***
-## Introdução e Objetivo Geral
-Introdução e Objetivo Geral
-## Levantamento de requisitos
-Funcionais e não funcionais
-## Cronograma
-Cronograma
-
 ### Motivação / Justificativa
 Recebi uma proposta de desenvolver uma aplicação _desktop_ que pudesse controlar mesas, pedidos e durante o atendimento. Algo que os clientes pudessem interagir com o garçons através de um dispositivo móvel para chama-lo  e o garçom fazer pedido, consultar a disponibilidade do produto ou ainda identificar a situação do pedido da mesa.
 
