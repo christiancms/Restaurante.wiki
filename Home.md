@@ -77,5 +77,4 @@ Efetuar testes no sistema | | | | | | | | |X|]
 
 Legenda:
 <br />Concluído: V
-
-Pendente: X
+<br />Pendente: X
