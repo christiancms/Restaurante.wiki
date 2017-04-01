@@ -14,36 +14,36 @@ EzzySoft - Controle de pedidos para restaurante
 
 ***
 ### Motivação / Justificativa
-Recebi uma proposta de desenvolver uma aplicação _desktop_ que pudesse controlar mesas, pedidos e durante o atendimento. Algo que os clientes pudessem interagir com o garçons através de um dispositivo móvel para chama-lo  e o garçom fazer pedido, consultar a disponibilidade do produto ou ainda identificar a situação do pedido da mesa.
+A facilidade na aquisição de dispositivos móveis gerou uma mudança no comportamento das pessoas e isso torna-se mais perceptível na forma de comunicação. Um ótimo caminho para aproximar clientes e consumidores pode ser explorado, fazendo com que abra um lacuna no mercado para o desenvolvimento de uma aplicação capaz de controlar mesas, pedidos, produtos e garçons, estes mesmos que registram as solicitações diretamente nas mesas. Por outro lado chamar uma garçom ou consultar o pedido pelo dispositivo móvel pode aumentar o conforto do cliente e o mantém dentro deste comportamento social.
 
 ### Objetivo Geral
-Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** na produção dos alimentos e resfriamento de bebidas de acordo com o consumo.
+Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** no andamento da  produção dos alimentos e disponbilidade de bebidas conforme o consumo.
 
 ### Objetivos Específicos
+**Realizar** estudo sobre as tecnologias utilizadas;
 **Verificar** a comunicação e entre a produção e o garçom assim como entre o mesmo e o cliente;
-
+** Projetar** as telas do sistema;
 **Identificar** qual a melhor forma de realizar os pedidos;
-
+**Modelagem** do diagrama ER;
 **Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
-
 **Analisar** a estrutura que recebe as informações e como são organizadas;
-
-**Apresentar** relatório para correção possíveis de falhas.
+**Apresentar** relatório para correção de possíveis de falhas.
+**Efetuar** testes;
 
 ### Levantamento de Requisitos
 O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o projeto inicial.
 
 **Requisitos Funcionais**
-* [RF 001] Cadastro, Alteração e Exclusão de funcionários
-* [RF 002] Cadastro, Alteração e Exclusão de mesas
-* [RF 003] Pedido pelo dispositivo móvel
-* [RF 004] Notificação de pedido pronto
-* [RF 005] Alterar margem de lucro por produto
-* [RF 006] Reservar e liberar mesas
-* [RF 007] Controle de mesas ocupadas
-* [RF 008] Visualizar cardápio
-* [RF 009] Enviar pedido para cozinha
-* [RF 010] Eventos de pedidos devem obter confirmação.
+* [RF 001] Cadastro, alteração e exclusão de funcionários;
+* [RF 002] Cadastro, alteração e exclusão de mesas;
+* [RF 003] Pedido pelo dispositivo móvel;
+* [RF 004] Notificação de pedido pronto;
+* [RF 005] Alterar margem de lucro por produto;
+* [RF 006] Reservar e liberar mesas;
+* [RF 007] Controle de mesas ocupadas;
+* [RF 008] Visualizar cardápio;
+* [RF 009] Enviar pedido para cozinha;
+* [RF 010] Confirmação de pedidos;
 
 **Requisitos Não Funcionais**
 * [RNF 001] Interface Amigável
