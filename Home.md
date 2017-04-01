@@ -58,13 +58,13 @@ O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o proje
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
-Realizar um aprofundamento nas tecnologias utilizadas | Pendente  | | | | | | |
-Projetar as telas do sistema | | Pendente | | | | 
-Aprimorar as funcionalidades e o design do sistema | |Pendente| | | | | | | |
-Desenvolver a modelagem do Diagrama ER | | | Pendente | | | | | | |
-Implementar o banco de dados | | | Pendente | | | | | |
-Desenvolver o sistema | | | |Pendente| Pendente|Pendente|Pendente|Pendente|
-Efetuar testes no sistema | | | | | | | | |Pendente|]
+Realizar um aprofundamento nas tecnologias utilizadas | X  | | | | | | |
+Projetar as telas do sistema | | X | | | | 
+Aprimorar as funcionalidades e o design do sistema | |X| | | | | | | |
+Desenvolver a modelagem do Diagrama ER | | | X | | | | | | |
+Implementar o banco de dados | | | X | | | | | |
+Desenvolver o sistema | | | |X| X|X|X|X|
+Efetuar testes no sistema | | | | | | | | |X|]
 
 ### Datas e Prazos
 | Mês  | Mar  | Abr  | Mai  |  Jun |
@@ -74,3 +74,7 @@ Efetuar testes no sistema | | | | | | | | |Pendente|]
 | 2º Seminário  |   |   |  Dia:13 |   |
 | E. Artigo  |   |   |   | Dia:19  |
 | S. Final  |   |   |   | Dia:26  |
+
+Legenda:
+Concluído: V
+Pendente: X
