@@ -74,7 +74,8 @@ Realizar um aprofundamento nas tecnologias utilizadas | X  | | | | | | |
 Projetar as telas do sistema | | X | | | | 
 Aprimorar as funcionalidades e o design do sistema | |X| | | | | | | |
 Desenvolver a modelagem do Diagrama ER | | | X | | | | | | |
-Implementação | | | X | | | | | |
+Analisar a estrutura | | | X | | | | | | |
+Implementar o banco de dados | | | X | | | | | |
 Desenvolver o sistema | | | |X| X|X|X|X|
 Efetuar testes no sistema | | | | | | | | |X|]
 
