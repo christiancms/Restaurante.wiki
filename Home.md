@@ -78,7 +78,8 @@ Analisar a estrutura | | | X | | | | | | |
 Detalhar o processo de comunicação interna | | | X | | | | | | |
 Implementar o banco de dados | | | X | | | | | |
 Desenvolver o sistema | | | |X| X|X|X|X|
-Efetuar testes no sistema | | | | | | | | |X|]
+Efetuar testes no sistema | | | | | | | | |X|
+Gerar gráfico | | | | | | | | |X|]
 
 ### Datas e Prazos
 | Mês  | Mar  | Abr  | Mai  |  Jun |
