@@ -64,6 +64,8 @@ O projeto possui os seguintes requisitos não funcionais:
 * SQL
 * Android
 
+### [Trello - EzzySoft](https://trello.com/b/TqJG5H38/ezzysoft-restaurante)
+
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
