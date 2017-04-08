@@ -28,6 +28,7 @@ Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pe
 * **Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
 * **Analisar** a estrutura que recebe as informações e como são organizadas;
 * **Apresentar** relatório para correção de possíveis de falhas;
+* **Implementar** a aplicação;
 * **Efetuar** testes.
 
 ### Levantamento de Requisitos
@@ -73,7 +74,7 @@ Realizar um aprofundamento nas tecnologias utilizadas | X  | | | | | | |
 Projetar as telas do sistema | | X | | | | 
 Aprimorar as funcionalidades e o design do sistema | |X| | | | | | | |
 Desenvolver a modelagem do Diagrama ER | | | X | | | | | | |
-Implementar o banco de dados | | | X | | | | | |
+Implementação | | | X | | | | | |
 Desenvolver o sistema | | | |X| X|X|X|X|
 Efetuar testes no sistema | | | | | | | | |X|]
 
