@@ -34,6 +34,7 @@ Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pe
 O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o projeto inicial.
 
 **Requisitos Funcionais**
+
 O projeto possui os seguintes requisitos funcionais:
 * [RF 001] Cadastro, alteração e exclusão de funcionários;
 * [RF 002] Cadastro, alteração e exclusão de mesas;
@@ -50,6 +51,7 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF 013] Relatório de consumo por marca.
 
 **Requisitos Não Funcionais**
+
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF 001] Interface Amigável;
 * [RNF 002] Tempo de resposta rápido;
