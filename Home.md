@@ -28,12 +28,13 @@ Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pe
 * **Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
 * **Analisar** a estrutura que recebe as informações e como são organizadas;
 * **Apresentar** relatório para correção de possíveis de falhas;
-* **Efetuar** testes;
+* **Efetuar** testes.
 
 ### Levantamento de Requisitos
 O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o projeto inicial.
 
 **Requisitos Funcionais**
+O projeto possui os seguintes requisitos funcionais:
 * [RF 001] Cadastro, alteração e exclusão de funcionários;
 * [RF 002] Cadastro, alteração e exclusão de mesas;
 * [RF 003] Pedido pelo dispositivo móvel;
@@ -46,18 +47,20 @@ O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o proje
 * [RF 010] Confirmação de pedidos;
 * [RF 011] Relatórios financeiro de vendas;
 * [RF 012] Relatório de produto por consumo;
-* [RF 013] Relatório de consumo por marca;
+* [RF 013] Relatório de consumo por marca.
 
 **Requisitos Não Funcionais**
-* [RNF 001] Interface Amigável
-* [RNF 002] Tempo de resposta rápido
-* [RNF 003] Permitir vários usuários simultâneos
-* [RNF 004] Definir perfis
+O projeto possui os seguintes requisitos não funcionais:
+* [RNF 001] Interface Amigável;
+* [RNF 002] Tempo de resposta rápido;
+* [RNF 003] Permitir vários usuários simultâneos;
+* [RNF 004] Definir perfis;
 * [RNF 005] Compatível com monitores de toque.
 
 ### Tecnologias que serão utilizadas
 * Java
 * SQL
+* Android
 
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
