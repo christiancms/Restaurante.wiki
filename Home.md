@@ -55,6 +55,10 @@ O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o proje
 * [RNF 004] Definir perfis
 * [RNF 005] Compatível com monitores de toque.
 
+### Tecnologias que serão utilizadas
+* Java
+* SQL
+
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
