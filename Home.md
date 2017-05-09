@@ -1,4 +1,4 @@
-![FATEC ADS](https://github.com/christiancms/Restaurante/blob/master/logo.jpg)
+![FATEC ADS](https://github.com/christiancms/Restaurante/blob/master/logo.png)
 
 Curso: Análise e Desenvolvimento de Sistemas
 
