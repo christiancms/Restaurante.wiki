@@ -70,10 +70,10 @@ O projeto possui os seguintes requisitos não funcionais:
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
-Realizar um aprofundamento nas tecnologias utilizadas | X  | | | | | | |
+Realizar um aprofundamento nas tecnologias utilizadas | V  | | | | | | |
 Projetar as telas do sistema | | X | | | | 
 Aprimorar as funcionalidades e o design do sistema | |X| | | | | | | |
-Desenvolver a modelagem do Diagrama ER | | | X | | | | | | |
+Desenvolver a modelagem do Diagrama ER | | | V | | | | | | |
 Analisar a estrutura | | | X | | | | | | |
 Detalhar o processo de comunicação interna | | | X | | | | | | |
 Relatório | | | X | | | | | |
