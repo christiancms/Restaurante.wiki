@@ -72,7 +72,7 @@ O projeto possui os seguintes requisitos não funcionais:
 * Consumir web service de produtos no dispositivo móvel
 * Produzir web service de pedidos no dispositivo móvel
 
-### DiagramaER
+### Diagrama ER
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
 ### Instalação
