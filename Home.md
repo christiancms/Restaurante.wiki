@@ -84,7 +84,7 @@ Servidor
 * Java JDK 8
 
 Dispositivo móvel
-* Android API 22
+* Android 5.1(API 22)
 
 
 ### [Trello - EzzySoft](https://trello.com/b/TqJG5H38/ezzysoft-restaurante)
