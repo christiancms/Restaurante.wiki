@@ -85,6 +85,15 @@ Servidor
 
 Dispositivo móvel
 * Android 5.1(API 22)
+*Instruções passo a passo
+1.Instalar Servidor de banco de dados (MySQL Server)
+1.1 Com o servidor rodando(em execução)criar o banco de dados
+1.2 Nome do banco 'restaurante'
+2.Instalar o servidor da aplicação
+2.1 Com o servidor rodando, abrir Console de Admin do Domínio
+2.2 Abrir 'Implantar uma aplicação'
+2.3 Localizar o arquivo '.war' compilador na pasta e OK
+2.4 Clique em 'Launch' para visualizar o link da aplicação.
 
 
 ### [Trello - EzzySoft](https://trello.com/b/TqJG5H38/ezzysoft-restaurante)
