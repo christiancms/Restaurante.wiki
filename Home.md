@@ -75,6 +75,17 @@ O projeto possui os seguintes requisitos não funcionais:
 ### DiagramaER
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
+### Instalação
+Pré-requisitos de instalação e compatibilidade
+
+Servidor
+* MySQL Server 5.7
+* Glassfish 4.1
+* Java JDK 8
+Dispositivo móvel
+* Android API 22
+
+
 ### [Trello - EzzySoft](https://trello.com/b/TqJG5H38/ezzysoft-restaurante)
 
 ### Cronograma
