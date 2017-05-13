@@ -63,7 +63,10 @@ O projeto possui os seguintes requisitos não funcionais:
 ### Tecnologias que serão utilizadas
 * Java
 * SQL
-* Android
+* Android e/ou Cordova
+* Framework PrimeFaces
+* JS
+* CSS
 ### DiagramaER
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
