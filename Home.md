@@ -64,6 +64,8 @@ O projeto possui os seguintes requisitos não funcionais:
 * Java
 * SQL
 * Android
+### DiagramaER
+![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
 ### [Trello - EzzySoft](https://trello.com/b/TqJG5H38/ezzysoft-restaurante)
 
