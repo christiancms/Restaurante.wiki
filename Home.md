@@ -85,6 +85,7 @@ Servidor
 
 Dispositivo móvel
 * Android 5.1(API 22)
+
 *Instruções passo a passo
 1.Instalar Servidor de banco de dados (MySQL Server)
 1.1 Com o servidor rodando(em execução)criar o banco de dados
