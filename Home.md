@@ -61,12 +61,17 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF 005] Compatível com monitores de toque.
 
 ### Tecnologias que serão utilizadas
-* Java
-* SQL
+* Java e Glassfish
+* MySQL
 * Android e/ou Cordova
 * Framework PrimeFaces
 * JS
 * CSS
+
+### Integração
+* Consumir web service de produtos no dispositivo móvel
+* Produzir web service de pedidos no dispositivo móvel
+
 ### DiagramaER
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
