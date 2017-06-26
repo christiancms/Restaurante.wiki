@@ -17,7 +17,7 @@ EzzySoft - Controle de pedidos para restaurante
 A facilidade na aquisição de dispositivos móveis gerou uma mudança no comportamento das pessoas e isso torna-se mais perceptível na forma de comunicação. Um ótimo caminho para aproximar clientes e consumidores pode ser explorado, fazendo com que abra um lacuna no mercado para o desenvolvimento de uma aplicação capaz de controlar mesas, pedidos, produtos e garçons, estes mesmos que registram as solicitações diretamente nas mesas. Por outro lado chamar uma garçom ou consultar o pedido pelo dispositivo móvel pode aumentar o conforto do cliente e o mantém dentro deste comportamento social.
 
 ### Objetivo Geral
-Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** no andamento da  produção dos alimentos e disponbilidade de bebidas conforme o consumo.
+Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** no andamento da  produção dos alimentos e disponibilidade de bebidas conforme o consumo.
 
 ### Objetivos Específicos
 * **Realizar** estudo sobre as tecnologias utilizadas;
@@ -106,14 +106,15 @@ Instruções passo a passo
 
 
 ### Referencial Teórico
-* Dado, Informação e Conhecimento
-* Similares
-* Tenologias
-Ambiente de Desenvolvimento de Interface - IDE Netbeans, uma estrutura de suporte, que permite que outro projeto de software possa ser organizado e desenvolvido. Assim como Android Studio é um ambiente de desenvolvimento integrado para criação de software em Java para dispositivos móveis. Algumas funcionalidades disponíveis nas IDE's:
+ Informação e Conhecimento
+* Aplicações Similares
+* Tecnologias
+    Ambiente de Desenvolvimento de Interface - IDE Netbeans, uma estrutura de suporte, que permite que outro projeto de software possa ser organizado e desenvolvido. Assim como Android Studio é um ambiente de desenvolvimento integrado para criação de software em Java para dispositivos móveis. Algumas funcionalidades disponíveis nas IDE's:
 * Editor modo gráfico interativo;
 * Integração com o banco de dados;
 * Plug-ins que aumentam as funcionalidades da IDE.
 Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento.
+
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
