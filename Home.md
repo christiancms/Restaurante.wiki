@@ -60,6 +60,8 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF 004] Definir perfis;
 * [RNF 005] Compatível com monitores de toque.
 
+### Layout do Sistema
+
 ### Tecnologias que serão utilizadas
 * Java e Glassfish
 * MySQL
@@ -153,4 +155,5 @@ Legenda:
 
 
 [Faculdade Senac-RS Pelotas](http://www.senacrs.com.br/unidades.asp?unidade=78)
+### Conclusões
 ### Referências
