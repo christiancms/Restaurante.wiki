@@ -135,7 +135,7 @@ Aprimorar as funcionalidades e o design do sistema | |V| | | | | | | |
 Desenvolver a modelagem do Diagrama ER | | | V | | | | | | |
 Analisar a estrutura | | | V | | | | | | |
 Detalhar o processo de comunicação interna | | | V | | | | | | |
-Relatório | | | X | | | | | |
+Relatório | | | A | | | | | |
 Desenvolver o sistema | | | |V| X|X|X|X|
 Efetuar testes no sistema | | | | | | | | |X|
 Gerar gráfico | | | | | | | | |X|]
@@ -152,6 +152,7 @@ Gerar gráfico | | | | | | | | |X|]
 Legenda:
 <br />Concluído: V
 <br />Pendente: X
+<br />Atrasado: A
 
 
 [Faculdade Senac-RS Pelotas](http://www.senacrs.com.br/unidades.asp?unidade=78)
