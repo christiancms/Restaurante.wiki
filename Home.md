@@ -117,7 +117,6 @@ Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http
 
     Java - é uma linguagem de programação que usa como paradigma a orientação a objeto.
     Ambiente de Desenvolvimento de Interface - IDE Netbeans, uma estrutura de suporte, que permite que outro projeto de software possa ser organizado e desenvolvido. Assim como Android Studio é um ambiente de desenvolvimento integrado para criação de software em Java para dispositivos móveis. 
-
 Algumas funcionalidades disponíveis nas IDE's:
  Editor modo gráfico interativo;
  Integração com o banco de dados;
