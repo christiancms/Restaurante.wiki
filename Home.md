@@ -60,9 +60,9 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF 004] Definir perfis;
 * [RNF 005] Compatível com monitores de toque.
 
-### Layout do Sistema
+### 6.Layout do Sistema
 
-### Tecnologias que serão utilizadas
+### 7.Tecnologias que serão utilizadas
 * Java e Glassfish
 * MySQL
 * Android e/ou Cordova
@@ -70,11 +70,11 @@ O projeto possui os seguintes requisitos não funcionais:
 * JS
 * CSS
 
-### Integração
+### 8.Integração
 * Consumir web service de produtos no dispositivo móvel
 * Produzir web service de pedidos no dispositivo móvel
 
-### Diagrama ER
+### 9.Diagrama ER
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
 ### Instalação
@@ -88,26 +88,7 @@ Servidor
 Dispositivo móvel
 * Android 5.1(API 22)
 
-
-Instruções passo a passo
-1. Instalar Servidor de banco de dados (MySQL Server)
-
-   1.1 Com o servidor rodando(em execução)criar o banco de dados
-
-   1.2  Nome do banco 'restaurante'
-
-2. Instalar o servidor da aplicação
-
-   2.1. Com o servidor rodando, abrir Console de Admin do Domínio
-
-   2.2 Abrir 'Implantar uma aplicação'
-
-   2.3 Localizar o arquivo '.war' compilador na pasta e OK
-
-   2.4 Clique em 'Launch' para visualizar o link da aplicação.
-
-
-### Referencial Teórico
+### 10.Referencial Teórico
 * Informações e Conhecimento<br />
     O produto desenvolvido é um software, que será utilizado no ambiente web através do navegador de internet e a sua integração para os pedidos acontecerá no dispositivo móvel Android<SUP>1</SUP>. Visando o apoio a [TI Sustentável](http://www.devmedia.com.br/ti-sustentavel-conceito-solucoes-e-consequencias/29394) os pedidos são realizados sem a necessidade de papéis pelo garçom no dispositivo móvel que pode enviá-los para a aplicação de retaguarda.
 
@@ -126,7 +107,7 @@ Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de info
 ***
 Android<SUP>1</SUP> é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
 
-### Cronograma
+### 11.Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
 Realizar um aprofundamento nas tecnologias utilizadas | V |V | | | | | |
@@ -156,5 +137,5 @@ Legenda:
 
 
 [Faculdade Senac-RS Pelotas](http://www.senacrs.com.br/unidades.asp?unidade=78)
-### Conclusões
-### Referências
+### 12.Conclusões
+### 13.Referências
