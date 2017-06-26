@@ -121,10 +121,8 @@ Algumas funcionalidades disponíveis nas IDE's: <br />
 Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento. <br />
 Armazenagem de dados:<br />
 Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de informação e que estão relacionadas entre si no formato SQL(Linguagem de Consulta Estruturada).
-<br />
-<hr>
-1 Android é o sistema operacional mais usado no mundo conforme 
-[GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
+***
+1 Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
 
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
