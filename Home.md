@@ -106,7 +106,7 @@ Instruções passo a passo
 
 
 ### Referencial Teórico
-* Informação e Conhecimento
+* Informações e Conhecimento
 
     O produto desenvolvido é um software, que será utilizado no ambiente web através do navegador de internet e a sua integração para os pedidos acontecerá no dispositivo móvel Android. Visando o apoio a [TI Sustentável](http://www.devmedia.com.br/ti-sustentavel-conceito-solucoes-e-consequencias/29394) o pedidos são realizados sem a necessidade de papéis pelo garçom no dispositivo móvel que pode envia-los para a aplicação de retaguarda.
 Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dipositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
