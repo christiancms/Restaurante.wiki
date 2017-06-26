@@ -120,7 +120,7 @@ Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http
 Algumas funcionalidades disponíveis nas IDE's: <br />
  Editor modo gráfico interativo; <br />
  Integração com o banco de dados; <br />
- Plug-ins que aumentam as funcionalidades da IDE.
+ Plug-ins que aumentam as funcionalidades da IDE. <br />
 Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento. <br />
 Armazenagem de dados:<br />
 Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de informação e que estão relacionadas entre si no formato SQL.
