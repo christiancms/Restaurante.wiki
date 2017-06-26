@@ -106,14 +106,21 @@ Instruções passo a passo
 
 
 ### Referencial Teórico
- Informação e Conhecimento
+* Informação e Conhecimento
+    O produto desenvolvido é um software, que será utilizado no ambiente web através do navegador de internet e a sua integração para os pedidos acontecerá no dispositivo móvel Android. Visando o apoio a [TI Sustentável](http://www.devmedia.com.br/ti-sustentavel-conceito-solucoes-e-consequencias/29394) o pedidos são realizados sem a necessidade de papéis pelo garçom no dispositivo móvel que pode envia-los para a aplicação de retaguarda.
+Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dipositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
 * Aplicações Similares
+    [Gestão e controle de pedidos, vendas e clientes](https://play.google.com/store/apps/details?id=br.com.meuspedidos&hl=pt_BR)
 * Tecnologias
-    Ambiente de Desenvolvimento de Interface - IDE Netbeans, uma estrutura de suporte, que permite que outro projeto de software possa ser organizado e desenvolvido. Assim como Android Studio é um ambiente de desenvolvimento integrado para criação de software em Java para dispositivos móveis. Algumas funcionalidades disponíveis nas IDE's:
-* Editor modo gráfico interativo;
-* Integração com o banco de dados;
-* Plug-ins que aumentam as funcionalidades da IDE.
+    Java - é uma linguagem de programação que usa como paradigma a orientação a objeto.
+    Ambiente de Desenvolvimento de Interface - IDE Netbeans, uma estrutura de suporte, que permite que outro projeto de software possa ser organizado e desenvolvido. Assim como Android Studio é um ambiente de desenvolvimento integrado para criação de software em Java para dispositivos móveis. 
+Algumas funcionalidades disponíveis nas IDE's:
+ Editor modo gráfico interativo;
+ Integração com o banco de dados;
+ Plug-ins que aumentam as funcionalidades da IDE.
 Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento.
+    Armazenagem de dados:
+    Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de informação e que estão relacionadas entre si no formato SQL.
 
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
