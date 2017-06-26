@@ -105,8 +105,15 @@ Instruções passo a passo
    2.4 Clique em 'Launch' para visualizar o link da aplicação.
 
 
-### [Referencial Teórico]
-
+### Referencial Teórico
+* Dado, Informação e Conhecimento
+* Similares
+* Tenologias
+Ambiente de Desenvolvimento de Interface - IDE Netbeans, uma estrutura de suporte, que permite que outro projeto de software possa ser organizado e desenvolvido. Assim como Android Studio é um ambiente de desenvolvimento integrado para criação de software em Java para dispositivos móveis. Algumas funcionalidades disponíveis nas IDE's:
+* Editor modo gráfico interativo;
+* Integração com o banco de dados;
+* Plug-ins que aumentam as funcionalidades da IDE.
+Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento.
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
