@@ -121,10 +121,8 @@ Algumas funcionalidades disponíveis nas IDE's:
  Editor modo gráfico interativo;
  Integração com o banco de dados;
  Plug-ins que aumentam as funcionalidades da IDE.
-Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento.
-
-Armazenagem de dados:
-
+Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento. <br />
+Armazenagem de dados:<br />
 Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de informação e que estão relacionadas entre si no formato SQL.
 
 ### Cronograma
