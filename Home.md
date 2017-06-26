@@ -124,8 +124,9 @@ Algumas funcionalidades disponíveis nas IDE's:
  Plug-ins que aumentam as funcionalidades da IDE.
 Ferramenta de controle de versão GIT que é um repositório de arquivos para o código-fonte de um programa em desenvolvimento.
 
-    Armazenagem de dados:
-    Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de informação e que estão relacionadas entre si no formato SQL.
+Armazenagem de dados:
+
+Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de informação e que estão relacionadas entre si no formato SQL.
 
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
