@@ -109,7 +109,7 @@ Instruções passo a passo
 * Informações e Conhecimento
 
     O produto desenvolvido é um software, que será utilizado no ambiente web através do navegador de internet e a sua integração para os pedidos acontecerá no dispositivo móvel Android<SUP>1</SUP>. Visando o apoio a [TI Sustentável](http://www.devmedia.com.br/ti-sustentavel-conceito-solucoes-e-consequencias/29394) os pedidos são realizados sem a necessidade de papéis pelo garçom no dispositivo móvel que pode enviá-los para a aplicação de retaguarda.
-<br /> Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
+<br /> <SUP>1</SUP>Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
 * Aplicação Similar
 
     [Gestão e controle de pedidos, vendas e clientes](https://play.google.com/store/apps/details?id=br.com.meuspedidos&hl=pt_BR)
