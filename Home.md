@@ -105,7 +105,7 @@ Instruções passo a passo
    2.4 Clique em 'Launch' para visualizar o link da aplicação.
 
 
-### [Trello - EzzySoft](https://trello.com/b/TqJG5H38/ezzysoft-restaurante)
+### [Referencial Teórico]
 
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
