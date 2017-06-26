@@ -9,17 +9,17 @@ Orientador Informal: Prof. Me Ângelo Gonçalves da Luz
 E-mail: christian.souza@gmail.com
 
 ***
-## 1.Título
+### 1. Título
 EzzySoft - Controle de pedidos para restaurante
 
 ***
-### 2.Motivação / Justificativa
+### 2. Motivação / Justificativa
 A facilidade na aquisição de dispositivos móveis gerou uma mudança no comportamento das pessoas e isso torna-se mais perceptível na forma de comunicação. Um ótimo caminho para aproximar clientes e consumidores pode ser explorado, fazendo com que abra um lacuna no mercado para o desenvolvimento de uma aplicação capaz de controlar mesas, pedidos, produtos e garçons, estes mesmos que registram as solicitações diretamente nas mesas. Por outro lado chamar uma garçom ou consultar o pedido pelo dispositivo móvel pode aumentar o conforto do cliente e o mantém dentro deste comportamento social.
 
-### 3.Objetivo Geral
+### 3. Objetivo Geral
 Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** no andamento da  produção dos alimentos e disponibilidade de bebidas conforme o consumo.
 
-### 4.Objetivos Específicos
+### 4. Objetivos Específicos
 * **Realizar** estudo sobre as tecnologias utilizadas;
 * **Verificar** a comunicação e entre a produção e o garçom assim como entre o mesmo e o cliente;
 * **Projetar** as telas do sistema;
@@ -31,7 +31,7 @@ Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pe
 * **Implementar** a aplicação;
 * **Efetuar** testes.
 
-### 5.Levantamento de Requisitos
+### 5. Levantamento de Requisitos
 O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o projeto inicial.
 
 **5.1 Requisitos Funcionais**
@@ -60,9 +60,9 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF 004] Definir perfis;
 * [RNF 005] Compatível com monitores de toque.
 
-### 6.Layout do Sistema
+### 6. Layout do Sistema
 
-### 7.Tecnologias que serão utilizadas
+### 7. Tecnologias que serão utilizadas
 * Java e Glassfish
 * MySQL
 * Android e/ou Cordova
@@ -70,11 +70,11 @@ O projeto possui os seguintes requisitos não funcionais:
 * JS
 * CSS
 
-### 8.Integração
+### 8. Integração
 * Consumir web service de produtos no dispositivo móvel
 * Produzir web service de pedidos no dispositivo móvel
 
-### 9.Diagrama ER
+### 9. Diagrama ER
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
 ### Instalação
