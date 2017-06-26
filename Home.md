@@ -111,13 +111,13 @@ Instruções passo a passo
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
 Realizar um aprofundamento nas tecnologias utilizadas | V |V | | | | | |
-Projetar as telas do sistema | | X | | | | 
-Aprimorar as funcionalidades e o design do sistema | |X| | | | | | | |
+Projetar as telas do sistema | | V | | | | 
+Aprimorar as funcionalidades e o design do sistema | |V| | | | | | | |
 Desenvolver a modelagem do Diagrama ER | | | V | | | | | | |
-Analisar a estrutura | | | X | | | | | | |
-Detalhar o processo de comunicação interna | | | X | | | | | | |
+Analisar a estrutura | | | V | | | | | | |
+Detalhar o processo de comunicação interna | | | V | | | | | | |
 Relatório | | | X | | | | | |
-Desenvolver o sistema | | | |X| X|X|X|X|
+Desenvolver o sistema | | | |V| X|X|X|X|
 Efetuar testes no sistema | | | | | | | | |X|
 Gerar gráfico | | | | | | | | |X|]
 
