@@ -122,7 +122,7 @@ Ferramenta de controle de versão GIT que é um repositório de arquivos para o 
 Armazenagem de dados:<br />
 Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de informação e que estão relacionadas entre si no formato SQL(Linguagem de Consulta Estruturada).
 ***
-1 Android é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
+Android<SUP>1</SUP> é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
 
 ### Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
