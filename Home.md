@@ -76,20 +76,25 @@ O projeto possui os seguintes requisitos não funcionais:
  Figura 1 - Modelo de Entidade e Relacionamento
 * **Caso de Uso**
 ![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/tcc1.png)
-```fig2
  Figura 2 - Diagrama de Casos de Uso
-```
+
 ### 7. Layout do Sistema
 ![Tela de Entrada](https://github.com/christiancms/Restaurante/blob/master/layout/login.png)
 Figura 3 - Tela de login do Sistema
 ![Tela de Menu](https://github.com/christiancms/Restaurante/blob/master/layout/menu.png)
+Figura 4 - Tela de menu do Sistema
 ![ProdutoCad](https://github.com/christiancms/Restaurante/blob/master/layout/produtoCad.png)
+Figura 5 - Tela de cadastro de produto
 ![Gráfico](https://github.com/christiancms/Restaurante/blob/master/layout/grafProdxMarca.png)
+Figura 6 - Modelo de gráfico gerado pelo sistema
 ![PDV](https://github.com/christiancms/Restaurante/blob/master/layout/pdv.png)
+Figura 7 - Tela do PDV (Ponto de Venda)
 ![Login Android](https://github.com/christiancms/Restaurante/blob/master/layout/loginAndroid.png)<br />
+Figura 8 - Tela de login do Android
 ![Menu Android](https://github.com/christiancms/Restaurante/blob/master/layout/menuAndroid.png)<br />
+Figura 9 - Tela de menu do Android
 ![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/produtosWS.png)
-
+Figura 10 - Tela de lista de produtos disponíveis
 
 
 ### 8. Integração
@@ -97,7 +102,7 @@ Figura 3 - Tela de login do Sistema
 * Produzir web service de pedidos no dispositivo móvel
 
 
-### 11. Referencial Teórico
+### 9. Referencial Teórico
 * Informações e Conhecimento<br />
     O produto desenvolvido é um software, que será utilizado no ambiente web através do navegador de internet e a sua integração para os pedidos acontecerá no dispositivo móvel Android<SUP>1</SUP>. Visando o apoio a [TI Sustentável](http://www.devmedia.com.br/ti-sustentavel-conceito-solucoes-e-consequencias/29394) os pedidos são realizados sem a necessidade de papéis pelo garçom no dispositivo móvel que pode enviá-los para a aplicação de retaguarda.
 
@@ -116,7 +121,7 @@ Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de info
 ***
 Android<SUP>1</SUP> é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
 
-### 12. Cronograma
+### 10. Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
 Realizar um aprofundamento nas tecnologias utilizadas | V |V | | | | | |
@@ -144,5 +149,5 @@ Legenda:
 <br />Pendente: X
 <br />Atrasado: A
 
-### 13. Conclusões
-### 14. Referências
+### 11. Conclusões
+### 12. Referências
