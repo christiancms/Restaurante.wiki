@@ -16,25 +16,27 @@ EzzySoft - Controle de pedidos para restaurante
 ### 2. Motivação / Justificativa
 A facilidade na aquisição de dispositivos móveis gerou uma mudança no comportamento das pessoas e isso torna-se mais perceptível na forma de comunicação. Um ótimo caminho para aproximar clientes e consumidores pode ser explorado, fazendo com que abra um lacuna no mercado para o desenvolvimento de uma aplicação capaz de controlar mesas, pedidos, produtos e garçons, estes mesmos que registram as solicitações diretamente nas mesas. Por outro lado chamar uma garçom ou consultar o pedido pelo dispositivo móvel pode aumentar o conforto do cliente e o mantém dentro deste comportamento social.
 
-### 3. Objetivo Geral
+### 3. Objetivos
+* **Objetivo Geral**
 Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** no andamento da  produção dos alimentos e disponibilidade de bebidas conforme o consumo.
 
-### 4. Objetivos Específicos
-* **Realizar** estudo sobre as tecnologias utilizadas;
-* **Verificar** a comunicação e entre a produção e o garçom assim como entre o mesmo e o cliente;
-* **Projetar** as telas do sistema;
-* **Identificar** qual a melhor forma de realizar os pedidos;
-* **Modelagem** do diagrama ER;
-* **Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
-* **Analisar** a estrutura que recebe as informações e como são organizadas;
-* **Apresentar** relatório para correção de possíveis de falhas;
-* **Implementar** a aplicação;
-* **Efetuar** testes.
+* **Objetivos Específicos**
+Para alcançar o objetivo geral será necessário:
+1. **Realizar** estudo sobre as tecnologias utilizadas;
+2. **Verificar** a comunicação e entre a produção e o garçom assim como entre o mesmo e o cliente;
+3. **Projetar** as telas do sistema;
+4. **Identificar** qual a melhor forma de realizar os pedidos;
+5. **Modelagem** do diagrama ER;
+6. **Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
+7. **Analisar** a estrutura que recebe as informações e como são organizadas;
+8. **Apresentar** relatório para correção de possíveis de falhas;
+9. **Implementar** a aplicação;
+10 **Efetuar** testes.
 
-### 5. Levantamento de Requisitos
+### 4. Levantamento de Requisitos
 O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o projeto inicial.
 
-**5.1 Requisitos Funcionais**
+* **Requisitos Funcionais**
 
 O projeto possui os seguintes requisitos funcionais:
 * [RF 001] Cadastro, alteração e exclusão de funcionários;
@@ -51,7 +53,7 @@ O projeto possui os seguintes requisitos funcionais:
 * [RF 012] Relatório de produto por consumo;
 * [RF 013] Relatório de consumo por marca.
 
-**5.2 Requisitos Não Funcionais**
+* **Requisitos Não Funcionais**
 
 O projeto possui os seguintes requisitos não funcionais:
 * [RNF 001] Interface Amigável;
@@ -60,8 +62,26 @@ O projeto possui os seguintes requisitos não funcionais:
 * [RNF 004] Definir perfis;
 * [RNF 005] Compatível com monitores de toque.
 
-### 6. Layout do Sistema
+### 5. Tecnologias que serão utilizadas
+* Java e Glassfish
+* MySQL
+* Android e/ou Cordova
+* Framework PrimeFaces
+* JS
+* CSS
+
+### 6. Diagramas
+* **Modelo ER**
+![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
+ Figura 1 - Modelo de Entidade e Relacionamento
+* **Caso de Uso**
+![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/tcc1.png)
+'''sh
+ Figura 2 - Diagrama de Casos de Uso
+'''
+### 7. Layout do Sistema
 ![Tela de Entrada](https://github.com/christiancms/Restaurante/blob/master/layout/login.png)
+Figura 3 - Tela de login do Sistema
 ![Tela de Menu](https://github.com/christiancms/Restaurante/blob/master/layout/menu.png)
 ![ProdutoCad](https://github.com/christiancms/Restaurante/blob/master/layout/produtoCad.png)
 ![Gráfico](https://github.com/christiancms/Restaurante/blob/master/layout/grafProdxMarca.png)
@@ -70,23 +90,12 @@ O projeto possui os seguintes requisitos não funcionais:
 ![Menu Android](https://github.com/christiancms/Restaurante/blob/master/layout/menuAndroid.png)<br />
 ![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/produtosWS.png)
 
-### 7. Tecnologias que serão utilizadas
-* Java e Glassfish
-* MySQL
-* Android e/ou Cordova
-* Framework PrimeFaces
-* JS
-* CSS
+
 
 ### 8. Integração
 * Consumir web service de produtos no dispositivo móvel
 * Produzir web service de pedidos no dispositivo móvel
 
-### 9. Diagrama ER
-![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
-
-### 10. Diagrama de Caso de Uso
-![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/tcc1.png)
 
 ### 11. Referencial Teórico
 * Informações e Conhecimento<br />
