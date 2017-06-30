@@ -17,10 +17,10 @@ EzzySoft - Controle de pedidos para restaurante
 A facilidade na aquisição de dispositivos móveis gerou uma mudança no comportamento das pessoas e isso torna-se mais perceptível na forma de comunicação. Um ótimo caminho para aproximar clientes e consumidores pode ser explorado, fazendo com que abra um lacuna no mercado para o desenvolvimento de uma aplicação capaz de controlar mesas, pedidos, produtos e garçons, estes mesmos que registram as solicitações diretamente nas mesas. Por outro lado chamar uma garçom ou consultar o pedido pelo dispositivo móvel pode aumentar o conforto do cliente e o mantém dentro deste comportamento social.
 
 ### 3. Objetivos
-* **Objetivo Geral**
+* **Objetivo Geral**<br />
 Facilitar o controle e aumentar a clareza da comunicação entre cozinha e os pedidos fazendo assim com que reduzam-se os erros de produção por falha de comunicação e auxiliar o **gestor** no andamento da  produção dos alimentos e disponibilidade de bebidas conforme o consumo.
 
-* **Objetivos Específicos**
+* **Objetivos Específicos**<br />
 Para alcançar o objetivo geral será necessário:
 1. **Realizar** estudo sobre as tecnologias utilizadas;
 2. **Verificar** a comunicação e entre a produção e o garçom assim como entre o mesmo e o cliente;
@@ -39,28 +39,28 @@ O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o proje
 * **Requisitos Funcionais**
 
 O projeto possui os seguintes requisitos funcionais:
-* [RF 001] Cadastro, alteração e exclusão de funcionários;
-* [RF 002] Cadastro, alteração e exclusão de mesas;
-* [RF 003] Pedido pelo dispositivo móvel;
-* [RF 004] Notificação de pedido pronto;
-* [RF 005] Alterar margem de lucro por produto;
-* [RF 006] Reservar e liberar mesas;
-* [RF 007] Controle de mesas ocupadas;
-* [RF 008] Visualizar cardápio;
-* [RF 009] Enviar pedido para cozinha;
-* [RF 010] Confirmação de pedidos;
-* [RF 011] Relatórios financeiro de vendas;
-* [RF 012] Relatório de produto por consumo;
-* [RF 013] Relatório de consumo por marca.
+1. [RF 001] Cadastro, alteração e exclusão de funcionários;
+2. [RF 002] Cadastro, alteração e exclusão de mesas;
+3. [RF 003] Pedido pelo dispositivo móvel;
+4. [RF 004] Notificação de pedido pronto;
+5. [RF 005] Alterar margem de lucro por produto;
+6. [RF 006] Reservar e liberar mesas;
+7. [RF 007] Controle de mesas ocupadas;
+8. [RF 008] Visualizar cardápio;
+9. [RF 009] Enviar pedido para cozinha;
+10. [RF 010] Confirmação de pedidos;
+11. [RF 011] Relatórios financeiro de vendas;
+12. [RF 012] Relatório de produto por consumo;
+13. [RF 013] Relatório de consumo por marca.
 
 * **Requisitos Não Funcionais**
 
 O projeto possui os seguintes requisitos não funcionais:
-* [RNF 001] Interface Amigável;
-* [RNF 002] Tempo de resposta rápido;
-* [RNF 003] Permitir vários usuários simultâneos;
-* [RNF 004] Definir perfis;
-* [RNF 005] Compatível com monitores de toque.
+1. [RNF 001] Interface Amigável;
+2. [RNF 002] Tempo de resposta rápido;
+3. [RNF 003] Permitir vários usuários simultâneos;
+4. [RNF 004] Definir perfis;
+5.* [RNF 005] Compatível com monitores de toque.
 
 ### 5. Tecnologias que serão utilizadas
 * Java e Glassfish
@@ -78,23 +78,23 @@ O projeto possui os seguintes requisitos não funcionais:
 ![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/tcc1.png)
  Figura 2 - Diagrama de Casos de Uso
 
-### 7. Layout do Sistema
+### 7. Leiaute do Sistema<br />
 ![Tela de Entrada](https://github.com/christiancms/Restaurante/blob/master/layout/login.png)
-Figura 3 - Tela de login do Sistema
+Figura 3 - Tela de login do Sistema<br />
 ![Tela de Menu](https://github.com/christiancms/Restaurante/blob/master/layout/menu.png)
-Figura 4 - Tela de menu do Sistema
+Figura 4 - Tela de menu do Sistema<br />
 ![ProdutoCad](https://github.com/christiancms/Restaurante/blob/master/layout/produtoCad.png)
-Figura 5 - Tela de cadastro de produto
+Figura 5 - Tela de cadastro de produto<br />
 ![Gráfico](https://github.com/christiancms/Restaurante/blob/master/layout/grafProdxMarca.png)
-Figura 6 - Modelo de gráfico gerado pelo sistema
+Figura 6 - Modelo de gráfico gerado pelo sistema<br />
 ![PDV](https://github.com/christiancms/Restaurante/blob/master/layout/pdv.png)
-Figura 7 - Tela do PDV (Ponto de Venda)
+Figura 7 - Tela do PDV (Ponto de Venda)<br />
 ![Login Android](https://github.com/christiancms/Restaurante/blob/master/layout/loginAndroid.png)<br />
-Figura 8 - Tela de login do Android
+Figura 8 - Tela de login do Android<br />
 ![Menu Android](https://github.com/christiancms/Restaurante/blob/master/layout/menuAndroid.png)<br />
-Figura 9 - Tela de menu do Android
-![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/produtosWS.png)
-Figura 10 - Tela de lista de produtos disponíveis
+Figura 9 - Tela de menu do Android<br />
+![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/produtosWS.png)<br />
+Figura 10 - Tela de lista de produtos disponíveis<br />
 
 
 ### 8. Integração
