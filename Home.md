@@ -65,7 +65,7 @@ O projeto possui os seguintes requisitos não funcionais:
 ![Tela de Menu](https://github.com/christiancms/Restaurante/blob/master/layout/menu.png)
 ![ProdutoCad](https://github.com/christiancms/Restaurante/blob/master/layout/produtoCad.png)
 ![Gráfico](https://github.com/christiancms/Restaurante/blob/master/layout/grafProdxMarca.png)
-
+![PDV](https://github.com/christiancms/Restaurante/blob/master/layout/pdv.png)
 
 
 ### 7. Tecnologias que serão utilizadas
