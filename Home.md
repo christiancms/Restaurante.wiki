@@ -158,6 +158,7 @@ Legenda:
 |Edécio| -Linguagem? (Java e Android)<br />-Cronograma x Objetivos Específicos (iguais)<br />-Android?<br />-Introdução nos itens||
 |Gladimir|-Colocar introdução nos Requisitos Funcionais;<br />-Colocar introdução nos Requisitos Não Funcionais;<br />-Colocar ponto final (ao invés de ponto e vírgula) ao final dos Objetivos Específicos;<br />-Colocar ponto final (ao invés de ponto e vírgula) ao final dos Requisitos Funcionais.||
 * **Segunda Banca**
+
 |Professor|Consideração|Ajuste|
 |---|---|---|
 |Ângelo|Mostrar a licença.<br />Escrever o README.md||
