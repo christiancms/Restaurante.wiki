@@ -62,6 +62,8 @@ O projeto possui os seguintes requisitos não funcionais:
 
 ### 6. Layout do Sistema
 ![Tela de Entrada](https://github.com/christiancms/Restaurante/blob/master/layout/login.png)
+![Tela de Menu](https://github.com/christiancms/Restaurante/blob/master/layout/menu.png)
+
 ### 7. Tecnologias que serão utilizadas
 * Java e Glassfish
 * MySQL
