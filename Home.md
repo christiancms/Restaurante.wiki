@@ -153,8 +153,8 @@ Legenda:
 ### 12. Considerações da Banca
 |Professor|Consideração|Ajuste|
 |---|---|---|
-|Ângelo|Faltou indicar as tecnologias a serem utilizadas; Integrar sistemas diferentes? Definir funcionalidades/integração com outros sistemas||
-|Edécio| -Linguagem? (Java e Android) -Cronograma x Objetivos Específicos (iguais) -Android? -Introdução nos itens||
+|Ângelo|Faltou indicar as tecnologias a serem utilizadas;<br />Integrar sistemas diferentes?<br />Definir funcionalidades/integração com outros sistemas||
+|Edécio| -Linguagem? (Java e Android)<br />-Cronograma x Objetivos Específicos (iguais)<br />-Android?<br />-Introdução nos itens||
 |Gladimir|-Colocar introdução nos Requisitos Funcionais; -Colocar introdução nos Requisitos Não Funcionais; -Colocar ponto final (ao invés de ponto e vírgula) ao final dos Objetivos Específicos; -Colocar ponto final (ao invés de ponto e vírgula) ao final dos Requisitos Funcionais.||
 
 
