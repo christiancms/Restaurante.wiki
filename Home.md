@@ -152,6 +152,7 @@ Legenda:
 ### 11. Conclusões
 ### 12. Considerações da Banca
 * **Primeira Banca**
+
 |Professor|Consideração|Ajuste|
 |---|---|---|
 |Ângelo|Faltou indicar as tecnologias a serem utilizadas;<br />Integrar sistemas diferentes?<br />Definir funcionalidades/integração com outros sistemas||
