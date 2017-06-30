@@ -155,7 +155,7 @@ Legenda:
 |---|---|---|
 |Ângelo|Faltou indicar as tecnologias a serem utilizadas;<br />Integrar sistemas diferentes?<br />Definir funcionalidades/integração com outros sistemas||
 |Edécio| -Linguagem? (Java e Android)<br />-Cronograma x Objetivos Específicos (iguais)<br />-Android?<br />-Introdução nos itens||
-|Gladimir|-Colocar introdução nos Requisitos Funcionais; -Colocar introdução nos Requisitos Não Funcionais; -Colocar ponto final (ao invés de ponto e vírgula) ao final dos Objetivos Específicos; -Colocar ponto final (ao invés de ponto e vírgula) ao final dos Requisitos Funcionais.||
+|Gladimir|-Colocar introdução nos Requisitos Funcionais;<br />-Colocar introdução nos Requisitos Não Funcionais;<br />-Colocar ponto final (ao invés de ponto e vírgula) ao final dos Objetivos Específicos;<br />-Colocar ponto final (ao invés de ponto e vírgula) ao final dos Requisitos Funcionais.||
 
 
 ### 13. Referências
