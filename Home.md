@@ -66,7 +66,9 @@ O projeto possui os seguintes requisitos não funcionais:
 ![ProdutoCad](https://github.com/christiancms/Restaurante/blob/master/layout/produtoCad.png)
 ![Gráfico](https://github.com/christiancms/Restaurante/blob/master/layout/grafProdxMarca.png)
 ![PDV](https://github.com/christiancms/Restaurante/blob/master/layout/pdv.png)
-
+![Login Android](https://github.com/christiancms/Restaurante/blob/master/layout/loginAndroid.png)
+![Menu Android](https://github.com/christiancms/Restaurante/blob/master/layout/menuAndroid.png)
+![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/produtosWS.png)
 
 ### 7. Tecnologias que serão utilizadas
 * Java e Glassfish
