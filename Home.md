@@ -10,7 +10,8 @@ E-mail: christian.souza@gmail.com
 
 ***
 ### 1. Introdução
-EzzySoft - Controle de pedidos para restaurante
+O EzzySoft - Controle de pedidos para restaurante é um facilitador tecnológico no segmento de alimentação com ênfase em restaurantes com atendimento por comanda. Os processos são _online_, e isso agiliza a comunicação entre as partes envolvidas e minimiza erros/falhas de comunicação.
+Divide-se principalmente em duas frentes: retaguarda ou caixa e coletor de pedidos com acesso aos produtos disponíveis em tempo real.
 
 ***
 ### 2. Motivação / Justificativa
