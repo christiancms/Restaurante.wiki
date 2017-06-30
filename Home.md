@@ -150,4 +150,12 @@ Legenda:
 <br />Atrasado: A
 
 ### 11. Conclusões
-### 12. Referências
+### 12. Considerações da Banca
+|Professor|Consideração|Ajuste|
+|---|---|---|
+|Ângelo|Faltou indicar as tecnologias a serem utilizadas; Integrar sistemas diferentes? Definir funcionalidades/integração com outros sistemas||
+|Edécio| -Linguagem? (Java e Android) -Cronograma x Objetivos Específicos (iguais) -Android? -Introdução nos itens||
+|Gladimir|-Colocar introdução nos Requisitos Funcionais; -Colocar introdução nos Requisitos Não Funcionais; -Colocar ponto final (ao invés de ponto e vírgula) ao final dos Objetivos Específicos; -Colocar ponto final (ao invés de ponto e vírgula) ao final dos Requisitos Funcionais.||
+
+
+### 13. Referências
