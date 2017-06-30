@@ -76,9 +76,9 @@ O projeto possui os seguintes requisitos não funcionais:
  Figura 1 - Modelo de Entidade e Relacionamento
 * **Caso de Uso**
 ![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/tcc1.png)
-'''sh
+```fig2
  Figura 2 - Diagrama de Casos de Uso
-'''
+```
 ### 7. Layout do Sistema
 ![Tela de Entrada](https://github.com/christiancms/Restaurante/blob/master/layout/login.png)
 Figura 3 - Tela de login do Sistema
