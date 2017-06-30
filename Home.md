@@ -77,10 +77,10 @@ O projeto possui os seguintes requisitos não funcionais:
 ### 9. Diagrama ER
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
 
-### 10 Diagrama de Caso de Uso
+### 10. Diagrama de Caso de Uso
 ![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/tcc1.png)
 
-### 11.Referencial Teórico
+### 11. Referencial Teórico
 * Informações e Conhecimento<br />
     O produto desenvolvido é um software, que será utilizado no ambiente web através do navegador de internet e a sua integração para os pedidos acontecerá no dispositivo móvel Android<SUP>1</SUP>. Visando o apoio a [TI Sustentável](http://www.devmedia.com.br/ti-sustentavel-conceito-solucoes-e-consequencias/29394) os pedidos são realizados sem a necessidade de papéis pelo garçom no dispositivo móvel que pode enviá-los para a aplicação de retaguarda.
 
@@ -99,7 +99,7 @@ Basicamente é um arquivo ou conjunto de arquivos que guardam algum tipo de info
 ***
 Android<SUP>1</SUP> é o sistema operacional mais usado no mundo conforme [GlobalStats](http://gs.statcounter.com/os-market-share) e geralmente os dispositivos móveis são mais acessíveis financeiramente e isso torna a solução com um custo total menor.
 
-### 12.Cronograma
+### 12. Cronograma
 Atividade | Abr  | Mai | Jun | Jul| Ago | Set | Out | Nov | Dez
 ------------ | :-------------: | :-------------: | :-------------: | :-------------: | :------------: | :-------------: | :---------: | :--------: | :---------:
 Realizar um aprofundamento nas tecnologias utilizadas | V |V | | | | | |
@@ -127,7 +127,5 @@ Legenda:
 <br />Pendente: X
 <br />Atrasado: A
 
-
-[Faculdade Senac-RS Pelotas](http://www.senacrs.com.br/unidades.asp?unidade=78)
-### 13.Conclusões
-### 14.Referências
+### 13. Conclusões
+### 14. Referências
