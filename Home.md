@@ -28,7 +28,7 @@ Para alcançar o objetivo geral será necessário:
 3. **Projetar** as telas do sistema;
 4. **Identificar** qual a melhor forma de realizar os pedidos;
 5. **Modelagem** do diagrama ER;
-6. **Reconhecer** quais produtos tem maior consumo por estação e dia da semana;
+6. **Gerar** Relatórios Gerenciais;
 7. **Analisar** a estrutura que recebe as informações e como são organizadas;
 8. **Apresentar** relatório para correção de possíveis de falhas;
 9. **Implementar** a aplicação;
