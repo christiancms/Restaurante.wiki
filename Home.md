@@ -80,35 +80,35 @@ O projeto possui os seguintes requisitos não funcionais:
  Figura 2 - Diagrama de Casos de Uso
 
 ### 7. Leiaute do Sistema<br />
-![Tela de Entrada](https://github.com/christiancms/Restaurante/blob/master/layout/login.png)
+![Tela de Entrada](https://github.com/christiancms/Restaurante/blob/master/layout/novo/login.png)
 Figura 3 - Tela de autenticação do Sistema<br />
 O usuário deve identificar-se para obter acesso a tela principal do sistema.<br /> 
 
-![Tela de Menu](https://github.com/christiancms/Restaurante/blob/master/layout/menu.png)
+![Tela de Menu](https://github.com/christiancms/Restaurante/blob/master/layout/novo/menu.png)
 Figura 4 - Tela de menu do Sistema<br />
 Menu de navegação do recursos, agrupado por categoria.<br />
 
-![ProdutoCad](https://github.com/christiancms/Restaurante/blob/master/layout/produtoCad.png)
+![ProdutoCad](https://github.com/christiancms/Restaurante/blob/master/layout/novo/produtoCad.png)
 Figura 5 - Tela de cadastro de produto<br />
 Formulário de preenchimento dos dados que descrevem o produto no sistema.<br />
 
-![Gráfico](https://github.com/christiancms/Restaurante/blob/master/layout/grafProdxMarca.png)
+![Gráfico](https://github.com/christiancms/Restaurante/blob/master/layout/novo/grafProdxMarca.png)
 Figura 6 - Modelo de gráfico gerado pelo sistema<br />
 Gráfico de representação das vendas de produtos por marcas.<br />
 
-![PDV](https://github.com/christiancms/Restaurante/blob/master/layout/pdv.png)
+![PDV](https://github.com/christiancms/Restaurante/blob/master/layout/novo/pdv.png)
 Figura 7 - Tela do PDV (Ponto de Venda)<br />
 Ponto de Venda para receber entrada manual do pedidos e operações de caixa.<br />
 
-![Login Android](https://github.com/christiancms/Restaurante/blob/master/layout/loginAndroid.png)<br />
+![Login Android](https://github.com/christiancms/Restaurante/blob/master/layout/novo/loginAndroid.png)<br />
 Figura 8 - Tela de login do Android<br />
 O colaborador/garçom deve identificar-se para obter acesso a tela principal do sistema auxiliar.<br />
 
-![Menu Android](https://github.com/christiancms/Restaurante/blob/master/layout/menuAndroid.png)<br />
+![Menu Android](https://github.com/christiancms/Restaurante/blob/master/layout/novo/menuAndroid.png)<br />
 Figura 9 - Tela de menu do Android<br />
 Menu de navegação das principais funcionalidades.<br />
 
-![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/produtosWS.png)<br />
+![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/novo/produtosWS.png)<br />
 Figura 10 - Tela de lista de produtos disponíveis<br />
 Tela de pedidos de produtos e informação da mesa solicitane.<br />
 
