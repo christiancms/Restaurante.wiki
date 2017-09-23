@@ -76,7 +76,7 @@ O projeto possui os seguintes requisitos não funcionais:
 ![DIAGRAMAER](https://github.com/christiancms/Restaurante/blob/master/src/main/java/br/com/ezzysoft/restaurante/util/diagrama/diagramaER.png)
  Figura 1 - Modelo de Entidade e Relacionamento
 * **Caso de Uso**
-![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/tcc1.png)
+![Diagrama de Caso de Uso](https://github.com/christiancms/Restaurante/blob/master/layout/novo/tcc2.png)
  Figura 2 - Diagrama de Casos de Uso
 
 ### 7. Leiaute do Sistema<br />
