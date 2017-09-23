@@ -61,15 +61,15 @@ O projeto possui os seguintes requisitos não funcionais:
 2. [RNF 002] Tempo de resposta rápido;
 3. [RNF 003] Permitir vários usuários simultâneos;
 4. [RNF 004] Definir perfis;
-5.* [RNF 005] Compatível com monitores de toque.
+5. [RNF 005] Compatível com monitores de toque.
 
 ### 5. Tecnologias que serão utilizadas
-* Java e Glassfish
-* MySQL
-* Android e/ou Cordova
-* Framework PrimeFaces
-* JS
-* CSS
+* [Java](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0ahUKEwjirvye9LvWAhVEIpAKHQK8BP0QFgg0MAI&url=http%3A%2F%2Fwww.oracle.com%2Ftechnetwork%2Fjava%2Fjavase%2Fdownloads%2Findex.html&usg=AFQjCNG9HwUyCVwOIeJtJFVQ2YKXrRFNmg) e [Glassfish](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiWj8mu9LvWAhWGGZAKHQksBysQFggnMAA&url=http%3A%2F%2Fwww.oracle.com%2Ftechnetwork%2Fmiddleware%2Fglassfish%2Foverview%2Findex.html&usg=AFQjCNGzWLdJ_m8dY5CmTpghqKj7pIwVMQ)
+* [MySQL](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjXxP2-9LvWAhVFkJAKHZXXDicQFggnMAA&url=https%3A%2F%2Fwww.mysql.com%2F&usg=AFQjCNGCxc1T7h30vd06QX6Hatei7ctdUw)
+* [Android](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj3vKnO9LvWAhVEGZAKHRIfDwkQFggqMAA&url=https%3A%2F%2Fdeveloper.android.com%2Findex.html&usg=AFQjCNGkXxtm9O-DuiENgyL-cthUfKwegw) e/ou [Cordova](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwih_dnZ9LvWAhXBvJAKHWcbBEQQFggnMAA&url=http%3A%2F%2Fphonegap.com%2F&usg=AFQjCNG1ra7Js9Qo6QGHtSOloIx4qGEnOA)
+* [PrimeFaces](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiI393k9LvWAhXIIJAKHfonDesQFggnMAA&url=https%3A%2F%2Fwww.primefaces.org%2F&usg=AFQjCNFHO88XBpeqzaNG2DtOVFhcff1f_A)
+* [JS](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwip16Xx9LvWAhUGTZAKHS9XCsEQFggnMAA&url=https%3A%2F%2Fwww.javascript.com%2F&usg=AFQjCNGCee6O6hzOZ5e_LfIIET3TV_Ewig)
+* [CSS](https://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0ahUKEwif7pr89LvWAhWJIZAKHdk3CkQQFgg3MAM&url=https%3A%2F%2Fwww.w3schools.com%2Fcss%2F&usg=AFQjCNEvXkLuuNEtmpmIQfqbK4eHEEga0g)
 
 ### 6. Diagramas
 * **Modelo ER**
