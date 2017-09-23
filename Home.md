@@ -108,7 +108,7 @@ O colaborador/garçom deve identificar-se para obter acesso a tela principal do 
 Figura 9 - Tela de menu do Android<br />
 Menu de navegação das principais funcionalidades.<br />
 
-![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/novo/produtosWS.png)<br />
+![Cardápio Android](https://github.com/christiancms/Restaurante/blob/master/layout/novo/produtoWS.png)<br />
 Figura 10 - Tela de lista de produtos disponíveis<br />
 Tela de pedidos de produtos e informação da mesa solicitane.<br />
 
