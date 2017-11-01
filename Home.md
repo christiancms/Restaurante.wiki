@@ -185,3 +185,5 @@ Legenda:
 [Glauber 2015] Glauber, N.(2015). Dominando o Android - do Básico ao Avançado 2ª Ed<br />
 [Deitel 2016] Deitel, P. e Deitel, H(2016). Java 8 - Como programar - 10ª Ed<br />
 [Cordeiro 2012] Cordeiro G.(2012) Aplicações Java para a web com JSF e JPA <br />
+
+[Artigo](https://www.overleaf.com/read/hjzncczrcngc#/40282257/)
