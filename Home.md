@@ -1,4 +1,4 @@
-![FATEC ADS](http://www.senacrs.com.br/imagens/logo_senac_impressao.png)
+![FATEC ADS](http://187.7.106.14/logo_senac.png)
 
 Curso: Análise e Desenvolvimento de Sistemas
 
