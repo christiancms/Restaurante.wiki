@@ -32,7 +32,7 @@ Para alcançar o objetivo geral será necessário:
 7. **Analisar** a estrutura que recebe as informações e como são organizadas;
 8. **Apresentar** relatório para correção de possíveis de falhas;
 9. **Implementar** a aplicação;
-10 **Efetuar** testes.
+10. **Efetuar** testes.
 
 ### 4. Levantamento de Requisitos
 O solicitante expôs as dificuldades e nenhuma ideia foi descartada para o projeto inicial.
